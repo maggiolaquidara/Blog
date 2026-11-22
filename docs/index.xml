@@ -9,7 +9,7 @@
 <link>https://your-website-url.example.com/</link>
 <atom:link href="https://your-website-url.example.com/index.xml" rel="self" type="application/rss+xml"/>
 <description>A blog built with Quarto</description>
-<generator>quarto-1.10.18</generator>
+<generator>quarto-1.11.9</generator>
 <lastBuildDate>Sat, 31 Oct 2026 04:00:00 GMT</lastBuildDate>
 <item>
   <title>This is the First Post</title>
@@ -22,6 +22,7 @@
 
 
 <p>Dr.&nbsp;Leggett likes Lemonheads.</p>
+<p>I am trying to write a blog post from the Computational Colt for the first time. Haha, it works! However, today is not Halloween, anymore. It is the 22nd of November! Oh, no! Our first time continuum break!</p>
 
 
 
@@ -50,7 +51,7 @@
   <category>analysis</category>
   <guid>https://your-website-url.example.com/posts/post-with-code/</guid>
   <pubDate>Mon, 26 Oct 2026 04:00:00 GMT</pubDate>
-  <media:content url="https://your-website-url.example.com/posts/post-with-code/image.jpg" medium="image" type="image/jpeg"/>
+  <media:content url="https://your-website-url.example.com/posts/post-with-code/image.jpg" medium="image" type="image/jpeg" height="96" width="144"/>
 </item>
 </channel>
 </rss>

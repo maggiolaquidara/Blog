@@ -6,3 +6,6 @@ categories: [thoughts]
 ---
 
 Dr. Leggett likes Lemonheads.
+
+I am trying to write a blog post from the Computational Colt for the first time. Haha, it works!
+However, today is not Halloween, anymore. It is the 22nd of November! Oh, no! Our first time continuum break!
