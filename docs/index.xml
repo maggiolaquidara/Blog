@@ -9,7 +9,7 @@
 <link>https://your-website-url.example.com/</link>
 <atom:link href="https://your-website-url.example.com/index.xml" rel="self" type="application/rss+xml"/>
 <description>A blog built with Quarto</description>
-<generator>quarto-1.11.9</generator>
+<generator>quarto-1.10.18</generator>
 <lastBuildDate>Sat, 31 Oct 2026 04:00:00 GMT</lastBuildDate>
 <item>
   <title>This is the First Post</title>
@@ -41,7 +41,8 @@
 
 
 
-<p>Vivian Riddler, Printer of the University. <br> How does it feel to be a printer of the university? <br> What is the printer of the university’s life like?</p>
+<p>Vivian Riddler, Printer of the University. <br> How does it feel to be a printer of the university? <br> What is the printer of the university’s life like? <br></p>
+<p>Next year, I should make sure to go work for a Place at the Table!</p>
 
 
 
@@ -51,7 +52,7 @@
   <category>analysis</category>
   <guid>https://your-website-url.example.com/posts/post-with-code/</guid>
   <pubDate>Mon, 26 Oct 2026 04:00:00 GMT</pubDate>
-  <media:content url="https://your-website-url.example.com/posts/post-with-code/image.jpg" medium="image" type="image/jpeg" height="96" width="144"/>
+  <media:content url="https://your-website-url.example.com/posts/post-with-code/image.jpg" medium="image" type="image/jpeg"/>
 </item>
 </channel>
 </rss>

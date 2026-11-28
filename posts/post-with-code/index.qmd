@@ -8,4 +8,6 @@ image: "image.jpg"
 
 Vivian Riddler, Printer of the University. <br>
 How does it feel to be a printer of the university? <br>
-What is the printer of the university's life like?
+What is the printer of the university's life like? <br>
+
+Next year, I should make sure to go work for a Place at the Table!
