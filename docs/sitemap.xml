@@ -16,4 +16,8 @@
     <loc>https://your-website-url.example.com/index.html</loc>
     <lastmod>2026-10-29T02:28:55.421Z</lastmod>
   </url>
+  <url>
+    <loc>https://your-website-url.example.com/posts/002_post/index.html</loc>
+    <lastmod>2026-11-30T20:38:13.334Z</lastmod>
+  </url>
 </urlset>

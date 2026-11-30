@@ -1,0 +1,13 @@
+---
+title: "Second Post"
+author: "Harlow Malloc"
+date: "2026-11-30"
+categories: [news, code, analysis]
+image: "sunrock.jpg"
+---
+
+Is this how you make a second post? 
+Yes! 
+
+Ostriches really do not know how to fly.
+"Wave imperitura"

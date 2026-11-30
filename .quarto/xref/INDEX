@@ -10,5 +10,8 @@
   },
   "about.qmd": {
     "about.html": "57a375fa"
+  },
+  "posts/002_post/index.qmd": {
+    "index.html": "1a76d900"
   }
 }

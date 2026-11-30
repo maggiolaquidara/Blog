@@ -9,8 +9,31 @@
 <link>https://your-website-url.example.com/</link>
 <atom:link href="https://your-website-url.example.com/index.xml" rel="self" type="application/rss+xml"/>
 <description>A blog built with Quarto</description>
-<generator>quarto-1.10.18</generator>
-<lastBuildDate>Sat, 31 Oct 2026 04:00:00 GMT</lastBuildDate>
+<generator>quarto-1.11.9</generator>
+<lastBuildDate>Mon, 30 Nov 2026 05:00:00 GMT</lastBuildDate>
+<item>
+  <title>Second Post</title>
+  <dc:creator>Harlow Malloc</dc:creator>
+  <link>https://your-website-url.example.com/posts/002_post/</link>
+  <description><![CDATA[ 
+
+
+
+
+
+<p>Is this how you make a second post? Yes!</p>
+<p>Ostriches really do not know how to fly. “Wave imperitura”</p>
+
+
+
+ ]]></description>
+  <category>news</category>
+  <category>code</category>
+  <category>analysis</category>
+  <guid>https://your-website-url.example.com/posts/002_post/</guid>
+  <pubDate>Mon, 30 Nov 2026 05:00:00 GMT</pubDate>
+  <media:content url="https://your-website-url.example.com/posts/002_post/sunrock.jpg" medium="image" type="image/jpeg" height="94" width="144"/>
+</item>
 <item>
   <title>This is the First Post</title>
   <dc:creator>Maggio </dc:creator>
@@ -52,7 +75,7 @@
   <category>analysis</category>
   <guid>https://your-website-url.example.com/posts/post-with-code/</guid>
   <pubDate>Mon, 26 Oct 2026 04:00:00 GMT</pubDate>
-  <media:content url="https://your-website-url.example.com/posts/post-with-code/image.jpg" medium="image" type="image/jpeg"/>
+  <media:content url="https://your-website-url.example.com/posts/post-with-code/image.jpg" medium="image" type="image/jpeg" height="96" width="144"/>
 </item>
 </channel>
 </rss>
