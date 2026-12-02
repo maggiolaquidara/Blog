@@ -27,9 +27,9 @@
 
 
  ]]></description>
-  <category>news</category>
-  <category>code</category>
-  <category>analysis</category>
+  <category>tests</category>
+  <category>thoughts</category>
+  <category>ostriches</category>
   <guid>https://your-website-url.example.com/posts/002_post/</guid>
   <pubDate>Mon, 30 Nov 2026 05:00:00 GMT</pubDate>
   <media:content url="https://your-website-url.example.com/posts/002_post/sunrock.jpg" medium="image" type="image/jpeg" height="94" width="144"/>
@@ -51,6 +51,7 @@
 
  ]]></description>
   <category>thoughts</category>
+  <category>templates</category>
   <guid>https://your-website-url.example.com/posts/welcome/</guid>
   <pubDate>Sat, 31 Oct 2026 04:00:00 GMT</pubDate>
 </item>
@@ -70,9 +71,8 @@
 
 
  ]]></description>
-  <category>news</category>
-  <category>code</category>
-  <category>analysis</category>
+  <category>tests</category>
+  <category>thoughts</category>
   <guid>https://your-website-url.example.com/posts/001_post/</guid>
   <pubDate>Mon, 26 Oct 2026 04:00:00 GMT</pubDate>
   <media:content url="https://your-website-url.example.com/posts/001_post/image.jpg" medium="image" type="image/jpeg" height="96" width="144"/>

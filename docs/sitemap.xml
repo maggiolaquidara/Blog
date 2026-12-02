@@ -2,11 +2,11 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
     <loc>https://your-website-url.example.com/about.html</loc>
-    <lastmod>2026-10-29T02:38:40.819Z</lastmod>
+    <lastmod>2026-11-09T23:44:17.274Z</lastmod>
   </url>
   <url>
     <loc>https://your-website-url.example.com/posts/welcome/index.html</loc>
-    <lastmod>2026-12-01T20:33:31.175Z</lastmod>
+    <lastmod>2026-12-02T16:15:54.635Z</lastmod>
   </url>
   <url>
     <loc>https://your-website-url.example.com/posts/post-with-code/index.html</loc>
@@ -18,10 +18,10 @@
   </url>
   <url>
     <loc>https://your-website-url.example.com/posts/002_post/index.html</loc>
-    <lastmod>2026-12-01T20:32:42.718Z</lastmod>
+    <lastmod>2026-12-02T16:14:33.388Z</lastmod>
   </url>
   <url>
     <loc>https://your-website-url.example.com/posts/001_post/index.html</loc>
-    <lastmod>2026-12-01T20:32:42.718Z</lastmod>
+    <lastmod>2026-12-02T16:14:35.554Z</lastmod>
   </url>
 </urlset>
