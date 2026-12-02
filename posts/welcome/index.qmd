@@ -2,7 +2,7 @@
 title: "This is the First Post"
 author: "Maggio"
 date: "2026-10-31"
-categories: [thoughts]
+categories: [thoughts, templates]
 ---
 
 Dr. Leggett likes Lemonheads.
