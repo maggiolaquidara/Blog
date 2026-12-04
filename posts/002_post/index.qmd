@@ -1,6 +1,6 @@
 ---
 title: "Second Post"
-author: "Harlow Malloc"
+author: "Maggio"
 date: "2026-11-30"
 categories: [tests, thoughts, ostriches]
 image: "sunrock.jpg"

@@ -4,9 +4,9 @@ image: profile.jpeg
 about:
   template: jolla
   links:
-    - icon: bluesky
-      text: Bluesky
-      href: https://bsky.app/
+    - icon: mortarboard-fill
+      text: GoogleScholar
+      href: https://scholar.google.com/citations?user=3zJsJyAAAAAJ&hl=it
     - icon: linkedin
       text: LinkedIn
       href: https://linkedin.com
