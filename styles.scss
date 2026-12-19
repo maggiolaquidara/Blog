@@ -1,6 +1,6 @@
 /*-- scss:defaults --*/
 $body-bg: #f7b05b;          /* page background */
-$body-color: #7d4f50;       /* main text color */
+$body-color: #553A41;       /* main text color */
 $link-color: #fbacbe;       /* link color */
 $navbar-bg: #fbacbe;        /* nav bar background */
 $navbar-fg: #768948;         /* nav bar text */
@@ -12,7 +12,7 @@ $footer-bg: #768948;        /* footer background */
 /* Font variables */
 $font-family-sans-serif: 'Mountains of Christmas', serif; /* body text */
 $headings-font-family: 'Mountains of Christmas', serif; /* headings */
-$font-size-root: 17px;                        /* base font size */
+$font-size-root: 18px;                        /* base font size */
 $line-height-base: 1.7;  /* line spacing */
 
 
@@ -21,4 +21,74 @@ $line-height-base: 1.7;  /* line spacing */
     background-color: #5448c8;
     color: #fea82f;
     border-radius: 4px;
+}
+
+.quarto-post .thumbnail img {
+  width: 140px;          
+  height: 120px;         
+  object-fit: cover;      /* This keeps the image nicely cropped */
+  margin: 10px;           /* This adds spacing around the image */
+}
+
+/* Post title */
+.quarto-post .listing-title {
+    font-size: 1.4rem; 
+    font-weight: 1000;
+}
+
+/* Post descriptions/subtitle */
+.quarto-post .listing-description {
+    font-size: 1.3rem; 
+    line-height: 1.6; 
+}
+
+/* Post metadata */
+.quarto-post .listing-date,
+.quarto-post .listing-author {
+    font-size: 1rem;
+}
+
+/* Hiding the default straight divider */
+.quarto-post + .quarto-post {
+  border-top: none !important;
+}
+
+hr.quarto-post-separator {
+  display: none !important;
+}
+
+.quarto-listing .quarto-post {
+  border-top: none !important;
+  border-bottom: none !important;
+}
+
+/* Adding a squiggly line to divide post thumbnails */
+.quarto-post {
+  border-top: none !important;
+  border-bottom: none !important;
+  padding-top: 1.5rem;
+  margin-top: 1.5rem;
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='20' height='8'%3E%3Cpath d='M0 4 Q5 0 10 4 Q15 8 20 4' fill='none' stroke='%23553A41' stroke-width='1.5'/%3E%3C/svg%3E");
+  background-repeat: repeat-x;
+  background-position: top center;
+  background-size: 20px 8px;
+}
+
+/* Vertical squiggly divider between metadata and title */
+.quarto-post {
+  position: relative;
+}
+
+.quarto-post::before {
+  content: '✕\A✕\A✕\A✕\A✕\A✕\A✕\A✕\A✕\A✕\A✕\A✕\A✕\A✕\A✕';
+  position: absolute;
+  top: 2rem;            /* Gap from the horizontal squiggly line */
+  bottom: 0;
+  left: 12.5%;          /* Adjust to position between columns */
+  width: 1rem;
+  white-space: pre;
+  line-height: 2;       /* Controls spacing between each ✕ */
+  font-size: 0.6rem;    /* Controls size of each ✕ */
+  color: #553A41;
+  overflow: hidden;
 }
