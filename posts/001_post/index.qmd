@@ -1,6 +1,6 @@
 ---
 title: "Post With Code"
-author: "Harlow Malloc"
+author: "Suino"
 date: "2026-10-26"
 categories: [tests, thoughts]
 image: "image.jpg"

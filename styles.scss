@@ -92,3 +92,12 @@ hr.quarto-post-separator {
   color: #553A41;
   overflow: hidden;
 }
+
+.quarto-post .thumbnail img {
+  width: 140px; 
+  height: 120px; 
+  object-fit: cover; 
+  margin: 10px; 
+  border: 10px solid #93C572; 
+  border-radius: 4px;
+}
